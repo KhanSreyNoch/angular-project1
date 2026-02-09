@@ -1,0 +1,93 @@
+/* Container Spacing */
+.category {
+  max-width: 1170px;
+  margin: 80px auto;
+  padding: 0 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Red Label Header */
+.list-name {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.box-red {
+  width: 20px;
+  height: 40px;
+  background-color: #db4444;
+  border-radius: 4px;
+}
+.show-name h2 {
+  color: #db4444;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Browse Header */
+.category_home {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.category_home h2 {
+  font-size: 36px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+/* Nav Arrows */
+.category_home_icon {
+  display: flex;
+  gap: 8px;
+}
+.nav-btn {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: none;
+  background-color: #f5f5f5;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --- THE CATEGORY CARDS --- */
+.icon_category {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); /* 6 items across */
+  gap: 30px;
+}
+
+.icon_card {
+  width: 170px;
+  height: 145px;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.icon_card i {
+  font-size: 40px; /* Larger icons as per image */
+}
+
+.icon_card span {
+  font-size: 16px;
+}
+
+/* Hover & Active States (The Red Theme) */
+.icon_card:hover,
+.icon_card.active {
+  background-color: #db4444;
+  color: #ffffff;
+  border-color: #db4444;
+}

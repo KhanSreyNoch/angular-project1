@@ -1,0 +1,237 @@
+.list-name {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.list-name > .box-red {
+  width: 20px;
+  height: 40px;
+  background-color: red;
+  border-radius: 5px;
+}
+.show-name > h2 {
+  color: red;
+}
+
+.header_this_month {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header_this_month > p {
+  background-color: rgb(179, 79, 79);
+  border-radius: 3px;
+  padding: 10px 20px;
+}
+.header_this_month > h2 {
+  font-size: 40px;
+}
+.img_best_product {
+  gap: 3px;
+  justify-content: space-around;
+  display: flex;
+  margin-bottom: 20px;
+}
+.img_best_product > .this_month {
+  height: 400px;
+  width: 400px;
+}
+
+.footer_img_this_month > img {
+  height: 250px;
+  width: 250px;
+  background-color: black;
+}
+
+.today_product {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.box_today_product {
+  position: relative;
+  width: 260px;
+  height: 260px;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+  /* display: flex;
+  align-items: center;
+  justify-content: center; */
+}
+.box_today_product > img {
+  margin: 40px 40px;
+}
+
+/* icons */
+.icons {
+  position: absolute;
+  top: 5px;
+  right: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.today_text > p > .product-name {
+  margin-top: 10px;
+  font-size: 20px;
+}
+
+.number {
+  font-size: 36px;
+  font-weight: bold;
+  color: #000;
+}
+.footer_img_this_month {
+  margin-top: 30px;
+}
+.text-footer-this-month > h2 {
+  font-size: 30px;
+}
+.text-footer-this-month > button {
+  margin-top: 10px;
+  font-size: 20px;
+  background-color: forestgreen;
+}
+/*  */
+/* icons */
+.icons {
+  position: absolute;
+  top: 5px;
+  right: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  background: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  cursor: pointer;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+/* hover effect */
+.icon:hover {
+  background: #f2f2f2;
+}
+
+/*  */
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.countdown {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.time-box {
+  text-align: center;
+}
+
+.label {
+  font-size: 14px;
+  color: #000;
+  margin-bottom: 6px;
+  display: block;
+}
+.stars {
+  color: #ffad33; /* Gold stars */
+  font-size: 14px;
+  margin-left: 12px;
+}
+.stars > i.gray {
+  color: gray;
+}
+.price {
+  color: red;
+}
+.rating-container {
+  display: flex;
+}
+.rating-container > .review-count {
+  margin-left: 10px;
+}
+.button-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+}
+
+.view-all-btn {
+  background-color: #db4444; /* The red from your button image */
+  color: white;
+  border: none;
+  padding: 16px 48px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.view-all-btn:hover {
+  background-color: #e03131;
+}
+
+.rating-container {
+  display: flex;
+}
+.circle {
+  margin-top: 20px;
+  display: flex;
+}
+input {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #333;
+  border-radius: 50%;
+  cursor: pointer;
+  display: grid;
+  place-content: center;
+}
+input[type="radio"]::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+.radio-red::before {
+  background-color: #db4444;
+}
+.radio-yellow::before {
+  background-color: #ffeb3b;
+}
+.radio-black::before {
+  background-color: #000000;
+}
+.radio-green::before {
+  background-color: #184344;
+}
+.circle2 {
+  width: 19px;
+  height: 19px;
+  background-color: rgb(218, 46, 46);
+  border-radius: 50%;
+  margin-top: 4px;
+  margin-left: 5px;
+}
